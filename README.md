@@ -157,6 +157,7 @@ Welcome to the AI Cheat Sheet, your ultimate guide to the world of Artificial In
 | [uptrain](https://uptrain.ai/)                           | [uptrain-ai/uptrain](https://github.com/uptrain-ai/uptrain)             | ![GitHub Repo stars](https://img.shields.io/github/stars/uptrain-ai/uptrain?style=social)           |
 | [trulens](https://www.trulens.org/)                      | [truera/trulens](https://github.com/truera/trulens)                     | ![GitHub Repo stars](https://img.shields.io/github/stars/truera/trulens?style=social)               |
 | [tonic-validate](https://docs.tonic.ai/validate)         | [TonicAI/tonic_validate](https://github.com/TonicAI/tonic_validate)     | ![GitHub Repo stars](https://img.shields.io/github/stars/TonicAI/tonic_validate?style=social)   |
+| [Kiln](https://kiln.tech) | [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) | ![GitHub Repo stars](https://img.shields.io/github/stars/Kiln-AI/Kiln?style=social) |
 | [LangEvals](https://github.com/langwatch/langevals)      | [langwatch/langevals](https://github.com/langwatch/langevals)           | ![GitHub Repo stars](https://img.shields.io/github/stars/langwatch/langevals?style=social)         |
 | [Poyro](https://github.com/poyro/poyro)                  | [poyro/poyro](https://github.com/poyro/poyro)                           | ![GitHub Repo stars](https://img.shields.io/github/stars/poyro/poyro?style=social)                   |
 
